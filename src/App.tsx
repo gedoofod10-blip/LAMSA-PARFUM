@@ -459,7 +459,7 @@ export default function App() {
                 <ul>
                   <li>
                     <CheckIcon />
-                    <span><strong>٥ صور احترافية لكل منتج</strong> (١٠ صور)</span>
+                    <span><strong>3 صور احترافية لكل منتج</strong> (6 صور)</span>
                   </li>
                   <li>
                     <CheckIcon />
@@ -497,7 +497,7 @@ export default function App() {
                 <ul>
                   <li>
                     <CheckIcon />
-                    <span><strong>٣ صور احترافية لكل منتج</strong> (١٥ صورة إجمالاً)</span>
+                    <span><strong>5 صور احترافية لكل منتج</strong> (25 صورة إجمالاً)</span>
                   </li>
                   <li>
                     <CheckIcon />
